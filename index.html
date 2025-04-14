@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Meeting Minutes</title>
+  </head>
+  <body>
+    <!-- Main Table for Layout -->
+    <table
+      border="1"
+      width="80%"
+      align="center"
+      cellspacing="0"
+      cellpadding="10"
+    >
+      <!-- Creates a Table Row for the Title -->
+      <tr>
+        <!-- Create a table cell within a table row across 2 columns -->
+        <td colspan="2" align="center">
+          <h1>Team Meeting Minutes</h1>
+          <h3><b>Meeting Topic:</b> Brainstorming</h3>
+          <h3><b>Date:</b> April 13, 2025</h3>
+        </td>
+      </tr>
+
+      <tr>
+        <!-- Attendance (left column) -->
+        <td valign="top">
+          <h3>Attendance List</h3>
+          <h4>Present:</h4>
+          <ul>
+            <li>John</li>
+            <li>Amy</li>
+            <li>Jessica</li>
+          </ul>
+          <h4>Absent:</h4>
+          <ul>
+            <li>Jane</li>
+          </ul>
+        </td>
+
+        <!-- Meeting Agenda (right column) -->
+        <td valign="top">
+          <h3>Meeting Agenda</h3>
+          <ul>
+            <li>Brainstorm what's the next feature by April 18, 2025.</li>
+            <li>Recruit experts and train interns.</li>
+          </ul>
+          <h3>Unfinished Business</h3>
+          <ul>
+            <li>Hear the future plan from the executives and investors.</li>
+            <li>Contact the manager for project timeline and budgets.</li>
+          </ul>
+          <h3>Finished Business</h3>
+          <ul>
+            <li>Contacted and confirmed interns.</li>
+          </ul>
+        </td>
+      </tr>
+
+      <!-- Questions and comments -->
+      <tr>
+        <!-- Questions (Left) -->
+        <td valign="top">
+          <details>
+            <summary>Questions/Comments</summary>
+            <li>What issues might we face on the ongoing projects?</li>
+          </details>
+        </td>
+
+        <!-- Comments (Right)-->
+        <td valign="top">
+          <h3>Meeting Images</h3>
+          <center>
+            <img
+              src="https://images.unsplash.com/photo-1601972599720-36938d4ecd31?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="What we want our app homepage to look like."
+              style="margin: 20px"
+              width="20%"
+              height="20%"
+            />
+            <img
+              src="https://plus.unsplash.com/premium_photo-1661542908637-87a9d3e597b2?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Target Age group."
+              style="margin: 20px"
+              width="20%"
+              height="20%"
+            />
+          </center>
+        </td>
+      </tr>
+    </table>
+
+    <!-- Audio and video elements -->
+    <!-- The controls attribute adds video controls, like play, pause, and volume. -->
+    <div class="media-container">
+      <video width="640" height="360" controls>
+        <source src=./video+audio/Video.mp4 type="video/mp4">
+      </video>
+      <audio controls>
+        <source src=./video+audio/Audio.mp3 type="audio/mpeg">
+      </audio>
+    </div>
+  </body>
+  <footer>
+    <p><i>Author: Gloria Lee</i></p>
+  </footer>
+  <!-- Leave a comment Button! -->
+  <form method="post">
+    <input
+      type="text"
+      name="comment_button"
+      placeholder="Enter your comment here."
+    />
+    <button type="post">Add Comment</button>
+  </form>
+</html>
